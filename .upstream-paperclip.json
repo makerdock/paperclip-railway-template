@@ -1,21 +1,21 @@
 {
-  "tracked_at_utc": "2026-12-14T03:16:42.420091+00:00",
+  "tracked_at_utc": "2026-12-16T01:55:00.332905+00:00",
   "dockerfile_sources": {
     "paperclipai_release": {
       "repo": "paperclipai/paperclip",
-      "tag": "v2026.1207.0",
-      "name": "v2026.1207.0",
-      "published_at": "2026-12-08T00:27:34Z"
+      "tag": "v2026.1214.0",
+      "name": "v2026.1214.0",
+      "published_at": "2026-12-14T21:50:31Z"
     },
     "paperclipai_npm": {
       "package": "paperclipai",
-      "version": "2026.1207.0"
+      "version": "2026.1214.0"
     },
     "hermes_agent_branch_head": {
       "repo": "NousResearch/hermes-agent",
       "branch": "main",
-      "sha": "67a05a23d66cb4b65d386626aaf47ebfc3430830",
-      "committed_at": "2026-12-14T02:56:22Z"
+      "sha": "f96cd768817f3d088fc6a8591d07940b53780ca3",
+      "committed_at": "2026-12-16T01:49:07Z"
     },
     "opencode_ai_npm": {
       "package": "opencode-ai",
@@ -25,15 +25,15 @@
   "package_json_sources": {
     "paperclipai_npm": {
       "package": "paperclipai",
-      "version": "2026.1207.0"
+      "version": "2026.1214.0"
     },
     "claude_code_npm": {
       "package": "@anthropic-ai/claude-code",
-      "version": "2.1.346"
+      "version": "2.1.348"
     },
     "codex_npm": {
       "package": "@openai/codex",
-      "version": "0.177.4"
+      "version": "0.178.0"
     }
   }
 }
