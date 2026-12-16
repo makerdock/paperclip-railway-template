@@ -1,5 +1,5 @@
 {
-  "tracked_at_utc": "2026-12-16T16:42:43.800122+00:00",
+  "tracked_at_utc": "2026-12-16T23:45:31.885124+00:00",
   "dockerfile_sources": {
     "paperclipai_release": {
       "repo": "paperclipai/paperclip",
@@ -14,8 +14,8 @@
     "hermes_agent_branch_head": {
       "repo": "NousResearch/hermes-agent",
       "branch": "main",
-      "sha": "1eb1c8f2a3cec6c36792f89a80dffb2ffc00492e",
-      "committed_at": "2026-12-16T16:09:52Z"
+      "sha": "9231bb87cef4a0091fc084aa346aeae7704f21e2",
+      "committed_at": "2026-12-16T23:39:40Z"
     },
     "opencode_ai_npm": {
       "package": "opencode-ai",
@@ -29,7 +29,7 @@
     },
     "claude_code_npm": {
       "package": "@anthropic-ai/claude-code",
-      "version": "2.1.348"
+      "version": "2.1.351"
     },
     "codex_npm": {
       "package": "@openai/codex",
