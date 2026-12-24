@@ -1,5 +1,5 @@
 {
-  "tracked_at_utc": "2026-12-24T04:56:36.216118+00:00",
+  "tracked_at_utc": "2026-12-24T13:15:35.943123+00:00",
   "dockerfile_sources": {
     "paperclipai_release": {
       "repo": "paperclipai/paperclip",
@@ -14,8 +14,8 @@
     "hermes_agent_branch_head": {
       "repo": "NousResearch/hermes-agent",
       "branch": "main",
-      "sha": "062877be89ea5c029e2e4eda592b28aa876ded00",
-      "committed_at": "2026-12-24T04:48:58Z"
+      "sha": "ccf7a54a5d3160e92fe5323267afe8e1a9c9337e",
+      "committed_at": "2026-12-24T12:50:40Z"
     },
     "opencode_ai_npm": {
       "package": "opencode-ai",
